@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">Mustafa<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#hackathons">Hackathons</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-tag">Available for opportunities</div>
+    <h1 class="hero-name">Mustafa Karu<span class="dot">.</span></h1>
+    <p class="hero-sub">Embedded Systems & IoT Developer · Educator</p>
+    <p class="hero-desc">
+      I build things that talk to hardware, tinker with microcontrollers,
+      and occasionally explain it all to people who have no idea what a GPIO pin is.
+    </p>
+    <div class="hero-btns">
+      <a href="Resume_Mustafa_updated.pdf" target="_blank" class="btn btn-primary">
+        <i class="fas fa-download"></i> Resume
+      </a>
+      <a href="#contact" class="btn btn-outline">Let's Talk</a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:mustafakaru45@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">01 / About</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>Who am I?</h2>
+        <p>
+          I'm a tech enthusiast with a passion for Embedded Systems and IoT
+          the kind of person who gets excited when a sensor finally sends the right data.
+          I've also spent time teaching, which means I can explain complex things without
+          making people want to sleep.
+        </p>
+        <p>
+          When I'm not debugging hardware, I'm building projects, attending hackathons,
+          or trying to figure out why my code worked once and never again.
+        </p>
+      </div>
+      <div class="about-img-box">
+        <img src="myself.png" alt="Your Name" class="profile-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">02 / Skills</div>
+    <h2>What I work with</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3><i class="fas fa-microchip"></i> Embedded & IoT</h3>
+        <div class="tags">
+          <span>Arduino</span><span>ESP32</span><span>Raspberry Pi</span>
+          <span>MQTT</span><span>I2C/SPI</span><span>RTOS</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3><i class="fas fa-code"></i> Languages</h3>
+        <div class="tags">
+          <span>C</span><span>C++</span><span>Python</span>
+          <span>JavaScript</span><span>HTML/CSS</span>
+          <span>Verilog</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+        <div class="tags">
+          <span>Git</span><span>VS Code</span><span>Linux</span>
+          <span>Firebase</span><span>Figma</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3><i class="fas fa-chalkboard-teacher"></i> Soft Skills</h3>
+        <div class="tags">
+          <span>Teaching</span><span>Technical Writing</span>
+          <span>Problem Solving</span><span>Team Collaboration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label">03 / Experience</div>
+    <h2>Where I've been</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">December 2025 – January 2026</span>
+          <h3>Embedded Systems & IoT Intern</h3>
+          <p class="company">Sardar Patel Institute of Technology</p>
+          <p>Mobile application for controlling an ESP32-powered robotic car.
+          <p>Designed an interactive interface with control buttons (forward, backward, left, right, clockwise,anticlockwise).</p>
+          <p>Established a wireless communication channel between the ESP32 and a smartphone.</p>
+          <p>Gained hands-on experience in mobile app development and IoT device communication.</p>
+
+          <div class="tags"><span>ESP32</span><span>MQTT</span><span>Python</span><span>Robotic Car</span><span>Embedded C</span><span>3D printing</span><span>Laser Cutting</span><span>Blender</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">December 2025</span>
+          <h3>GenAI Powered Data Analytics Job Simulation</h3>
+          <p class="company">TATA</p>
+          <p>Exploratory data analysis and risk profiling.</p>
+          <p>Predicting delinquency with AI.</p>
+          <p>Business report and data storytelling for collections strategy.</p>  
+          <p>Implementing an AI-driven collections strategy.</p>
+          <div class="tags"><span>GenAI</span><span>Data Analytics</span><span>Python</span><span>Machine Learning</span><span>TATA</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">May 2026 – june 2026</span>
+          <h3>AWS Cloud Practitioner Essentials</h3>
+          <p class="company">Amazon Web Services</p>
+          <p>Cloud Fundamentals: Solid understanding of the AWS Cloud value proposition and its basic global infrastructure.</p>
+          <p>Core AWS Services: Foundational knowledge of key services across compute (EC2), storage (S3), databases, and networking.</p>
+          <p>Security and Compliance: Awareness of AWS security best practices, including IAM, encryption, and compliance frameworks.</p>
+          <p>Billing & Pricing: Understanding of AWS pricing models, account management, billing tools, and support options.</p>
+          <div class="tags"><span>AWS</span><span>Cloud Computing</span><span>IAM</span><span>EC2</span><span>S3</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">coaching students</span>
+          <h3>Teaching / Educator</h3>
+          <p class="company">RKDEMY</p>
+          <p>Taught BEEE, EDC, DSD, LIC, NTCS, Maths 3 & 4. Simplified complex concepts for better understanding. Electronics and Telecommunication core subjects.</p>
+          <div class="tags"><span>Teaching</span><span>Mentoring</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">04 / Projects</div>
+    <h2>Things I've built</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-top">
+          <i class="fas fa-folder-open"></i>
+          <div class="project-links">
+            <a href="https://github.com/mustafak45/Face-Recognition-based-door-lock-system-with-dual-authentication-of-RFID-card-tags-and-safety-" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://github.com/mustafak45/Face-Recognition-based-door-lock-system-with-dual-authentication-of-RFID-card-tags-and-safety-" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3>Face Recognition based door lock system with dual authentication of RFID card tags and safety features like Gas sensor and Motion sensor</h3>
+        <p>This project involves designing and implementing a smart door lock system that uses face recognition for primary authentication and RFID card tags for secondary verification. It also includes safety features like gas sensors and motion sensors for enhanced security. It also includes user friendly interface like if a person is recognized, the Green LED will glow and buzzer will beep twice, and LCD display will show Welcome, and if the person is not recognized, Red LED will glows, buzzer gives a long beep and LCD dsiplays Unknown Detection.</p>
+        <div class="tags"><span>Embedded C</span><span>Python</span><span>MQTT</span><span>Raspberry Pi</span><span>Arduino Uno</span></div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <i class="fas fa-folder-open"></i>
+          <div class="project-links">
+            <a href="https://github.com/mustafak45/Distance-Measuring-device" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://github.com/mustafak45/Distance-Measuring-device" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3>Distance Measuring Device</h3>
+        <p>This project seems to be very easy and begineer friendly, but this project actually solves many real life problems. This device uses ultrasonic sensors to measure distances and provides accurate readings for various applications. The main component over here is the HCSR04 ultrasonic sensor. I've used Arduino Uno as the main micro-controller. It gives real-time distance measurements.</p>
+        <div class="tags"><span>Arduino</span><span>C++</span><span>Sensors</span></div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <i class="fas fa-folder-open"></i>
+          <div class="project-links">
+            <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3>FPGA Based Matrix multiplier</h3>
+        <p>Basically this is a project focusing on Verilog HDL and FPGA development for implementing a matrix multiplier. This was a basic project built by me for hands-on experience with FPGA development. I've used Tango Nano development board for the same. Switch acts as the input part and LED acts as output for the same. For example if I have 4X4 matrix and Ive to multiply them, I need 32 switches and 16 LEDs.</p>
+        <div class="tags"><span>Tango Nano </span><span>Verilog</span><span>Python</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HACKATHONS -->
+  <section id="hackathons">
+    <div class="section-label">05 / Hackathons</div>
+    <h2>Built under pressure 🔥</h2>
+    <div class="hackathon-grid">
+
+      <div class="hackathon-card">
+        <div class="hack-year">2025</div>
+        <h3>Smart India Hackathon</h3>
+        <p class="hack-org">Organized by: SIH 2025</p>
+        <p>Development of Low-cost Camera-Based Automated Beach Sand Grain Size Mapping System / Qualified in college rounds</p>
+        <div class="tags"><span>IoT</span><span>Hardware</span><span>Team of 4</span><span>Civil</span><span>ML</span></div>
+      </div>
+
+      <div class="hackathon-card">
+        <div class="hack-year">2026</div>
+        <h3>Quantam Hacks</h3>
+        <p class="hack-org">Organized by: Techskills x RKDEMY</p>
+        <p>Apartment Visitor Security & Fake Entry Detection System / 1st Runner-up</p>
+        <div class="tags"><span>Python</span><span>ML</span><span>12hrs</span><span>Team of 4</span><span>Embedded System</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">06 / Contact</div>
+    <h2>Let's connect</h2>
+    <p class="contact-sub">Open to internships, projects, collaborations, or just a good tech conversation.</p>
+    <a href="mailto:mustafakaru45@gmail.com" class="btn btn-primary contact-btn">
+      <i class="fas fa-paper-plane"></i> Say Hello
+    </a>
+    <div class="contact-links">
+      <a href="https://github.com/mustafak45" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://www.linkedin.com/in/mustafa-karu-1359b3385" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed & Built by <span>Mustufa Karu</span> · <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
